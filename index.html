@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore 50 methane sources observed from space and discover how satellite evidence can support climate action.">
+  <meta name="theme-color" content="#0a1920">
+  <title>The Invisible Emissions Map</title>
+  <link rel="stylesheet" href="assets/leaflet/leaflet.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="assets/leaflet/leaflet.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="#home" class="wordmark" aria-label="Home, The Invisible Emissions Map">
+        <svg aria-hidden="true" width="34" height="34" viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="11" stroke="currentColor"/><ellipse cx="18" cy="18" rx="17" ry="6" transform="rotate(-36 18 18)" stroke="currentColor"/><circle cx="27" cy="9" r="2.6" fill="currentColor"/></svg>
+        <span>Invisible<br>Emissions Map</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#why-methane">Why methane</a>
+        <a href="#from-space">From space</a>
+        <a href="#explore">Explore map</a>
+        <a href="#action">Detection to action</a>
+        <a href="#sources">Sources</a>
+      </nav>
+      <a class="header-cta" href="#explore">Open the map <span class="arrow-icon" aria-hidden="true"></span></a>
+    </div>
+  </header>
+  <main id="main">
+    <section id="home" class="hero" aria-labelledby="hero-title">
+      <div class="hero-image"></div>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> An Earth observation campaign</p>
+          <h1 id="hero-title">Making the<br>invisible <em>visible.</em></h1>
+          <p class="hero-description">Methane is invisible to the naked eye. Satellites can detect it from orbit. Explore real emission sources and see how evidence from space can support climate action on Earth.</p>
+          <div class="hero-links">
+            <a class="button primary" href="#explore">Explore the methane map <span class="arrow-icon" aria-hidden="true"></span></a>
+            <a class="text-link" href="#from-space">How satellites detect methane <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <p class="image-caption">Earth from orbit · Illustration</p>
+      </div>
+      <div class="wrap hero-stats">
+        <article><strong>~80<span>×</span></strong><div>Methane’s warming potential versus CO₂ over 20 years <a href="#ref-ipcc">[1]</a></div></article>
+        <article><strong>~12 <span>years</span></strong><div>Methane’s estimated atmospheric perturbation lifetime <a href="#ref-ipcc">[1]</a></div></article>
+        <article><strong><span id="hero-sources">—</span><span class="stat-unit"> sources</span></strong><div><span id="hero-countries">—</span> countries in the November 2026 snapshot <a href="#ref-data">[7]</a></div></article>
+      </div>
+    </section>
+
+    <section id="why-methane" class="section light">
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow"><span></span> Why methane matters</p>
+          <h2>A shorter lifetime.<br>A powerful warming effect.</h2>
+        </div>
+        <div class="body-copy">
+          <p>Methane (CH₄) traps heat in the atmosphere. Wetlands release it naturally, and human activities add more through agriculture, fossil fuel operations and waste. Over 20 years, a tonne of methane has roughly 80 times the warming effect of a tonne of carbon dioxide. Methane’s atmospheric perturbation lifetime is about 12 years. Cutting methane can slow near-term warming while sustained CO₂ reductions address long-term warming. <a href="#ref-ipcc">[1]</a></p>
+          <p>The 2021 Global Methane Assessment estimated that cutting human-caused methane emissions by up to 45% could avoid nearly 0.3°C of warming by 2045 under its scenario. Emission inventories can miss short-lived leaks, so finding large point sources gives operators a chance to investigate. Those sources represent just one part of global methane emissions. <a href="#ref-assessment">[2]</a> <a href="#ref-lauvaux">[3]</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="from-space" class="section space-section">
+      <div class="wrap">
+        <p class="eyebrow"><span></span> From space</p>
+        <h2>How satellites detect methane</h2>
+        <ol class="science-grid">
+          <li><svg aria-hidden="true" viewBox="0 0 48 48"><circle cx="15" cy="12" r="5"/><path d="M15 2v3m0 14v3M5 12H2m26 0h-3M7 4l3 3m10 10 3 3m4 4 6 12 9-14M3 38q18-6 42 0"/></svg><h3>Sunlight reflects</h3><p>Sunlight passes through the atmosphere, reflects off the surface and travels back toward an orbiting instrument.</p></li>
+          <li><svg aria-hidden="true" viewBox="0 0 48 48"><path d="M3 35h42M4 19c7 0 7-9 13-9s7 17 13 17 7-12 14-12M12 34v7m12-7v7m12-7v7"/></svg><h3>Methane leaves a signature</h3><p>Methane absorbs specific shortwave-infrared wavelengths. Spectrometers measure the resulting changes in reflected light.</p></li>
+          <li><svg aria-hidden="true" viewBox="0 0 48 48"><circle cx="24" cy="24" r="15"/><circle cx="24" cy="24" r="6"/><path d="M24 3v8m0 26v8M3 24h8m26 0h8"/></svg><h3>Researchers trace the plume</h3><p>Plume observations and wind data help estimate where methane came from and how quickly it was emitted. Ground checks can help verify the source. <a href="#ref-jacob">[4]</a></p></li>
+        </ol>
+        <p class="instrument-note"><strong>Different instruments, different scales.</strong> Sentinel‑5P’s TROPOMI observes broad areas. NASA’s EMIT imaging spectrometer aboard the ISS provides methane plume data at roughly 60 m resolution. Clouds, sunlight, surface conditions, revisit schedules and measurement uncertainty affect what researchers can detect. <a href="#ref-jacob">[4]</a> <a href="#ref-emit">[5]</a></p>
+      </div>
+    </section>
+
+    <section id="explore" class="section map-section">
+      <div class="wrap">
+        <p class="eyebrow"><span></span> Explore the data</p>
+        <h2>Explore methane emissions from space</h2>
+        <p class="section-intro">Major methane point sources identified by UNEP IMEO’s Methane Alert and Response System. <a href="#ref-data">November 2026 snapshot [7]</a></p>
+        <noscript><p class="notice">Enable JavaScript to use the map and source list. You can also open the <a href="data/methane-sources.json">source dataset</a>.</p></noscript>
+        <p id="data-error" class="notice" role="alert" hidden>Source data could not load. Reload the page or open it through a local HTTP server.</p>
+        <div class="explorer">
+          <form class="filters" id="filters">
+            <div><label for="sector">Sector</label><select id="sector" disabled><option value="">All sectors</option><option>Oil and gas</option><option>Coal</option><option>Waste</option></select></div>
+            <div><label for="country">Country</label><select id="country" disabled><option value="">All countries</option></select></div>
+            <div class="search-filter"><label for="search">Source ID</label><input id="search" type="search" placeholder="e.g. MEX_S_003" disabled></div>
+            <button id="reset" type="reset" disabled>Reset filters</button>
+          </form>
+          <div class="explorer-meta">
+            <p id="result-count" role="status">Loading sources…</p>
+            <ul class="legend" aria-label="Sector colors"><li><span class="dot oil"></span>Oil and gas</li><li><span class="dot coal"></span>Coal</li><li><span class="dot waste"></span>Waste</li></ul>
+          </div>
+          <div class="explorer-grid">
+            <div class="map-column">
+              <p id="map-notice" class="notice map-notice" role="status" hidden></p>
+              <div id="map" aria-label="Methane source map" role="region"></div>
+            </div>
+            <aside class="source-panel" aria-labelledby="source-panel-title">
+              <div class="source-panel-heading"><h3 id="source-panel-title">Sources</h3><p>Select a source for observation details.</p></div>
+              <div id="source-detail" hidden></div>
+              <p id="empty" class="empty" hidden>No sources match these filters. Try changing or resetting them.</p>
+              <ul id="source-list" class="source-list" aria-label="Matching methane sources"></ul>
+            </aside>
+          </div>
+        </div>
+        <p class="map-caption">Marker colors show sectors <span aria-hidden="true">·</span> All markers have equal size <span aria-hidden="true">·</span> <a href="#methodology">Read the data limitations</a></p>
+        <div class="snapshot" aria-labelledby="snapshot-title">
+          <div><h3 id="snapshot-title">Full snapshot</h3><p id="snapshot-total">Loading source totals…</p></div>
+          <ul id="sector-breakdown" class="sector-breakdown" aria-label="Source counts by sector"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="action" class="section light">
+      <div class="wrap">
+        <p class="eyebrow"><span></span> Detection to action</p>
+        <h2>What happens after a plume is seen?</h2>
+        <p class="section-intro">Shared satellite evidence gives governments, operators and international organizations a common starting point. Acting on that evidence takes technical expertise, resources, trust and accountability. <a href="#ref-mars">[6]</a></p>
+        <ol class="action-steps"><li>Satellite observation</li><li>Scientific verification</li><li>Notify governments and operators</li><li>Investigate and mitigate</li><li>Follow-up monitoring</li></ol>
+        <div class="response-card">
+          <div><h3>The response gap</h3><p id="notified-summary">Loading notification counts…</p><p id="unnotified-summary"></p><p>Notification eligibility depends on timing and sector. A missing status leaves the response unknown. Feedback alone cannot establish whether emissions fell. <a href="#ref-dictionary">[8]</a></p></div>
+          <div><h4>Feedback among notified sources</h4><dl id="response-counts" class="response-counts"></dl></div>
+        </div>
+        <div class="case-grid">
+          <article><p class="eyebrow">Algeria · 2024 · DZA_S_012</p><h3>Hassi Messaoud</h3><p>UNEP reports mitigation of a methane release linked to an unlit flare and a malfunctioning valve. The case shows how satellite observations can give operators a starting point for investigating equipment, and how subsequent observations can help assess conditions after corrective work.</p><a href="https://wedocs.unep.org/items/33a43a3a-8a2a-4831-8f18-e09e472623b0">Read the UNEP case study <span class="arrow-icon" aria-hidden="true"></span></a></article>
+          <article><p class="eyebrow">Nigeria · 2024 · NGA_S_006</p><h3>Niger Delta</h3><p>UNEP reports mitigation of emissions associated with a gas compressor after a leaking component was replaced. The case study also notes signs of possible later emissions. Continued monitoring can help operators and authorities decide when to investigate again.</p><a href="https://wedocs.unep.org/items/93e6eebe-a3e4-4c92-994b-7767ad4c6b97">Read the UNEP case study <span class="arrow-icon" aria-hidden="true"></span></a></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="sources" class="section sources-section">
+      <div class="wrap">
+        <p class="eyebrow"><span></span> Sources and methodology</p>
+        <h2>Detection is only the beginning.</h2>
+        <p class="section-intro">Explore UNEP’s original observations, share evidence with its limitations, and support transparent monitoring and coordinated methane mitigation.</p>
+        <a class="button primary" href="https://methanedata.unep.org/download-dataset">Explore UNEP’s data <span class="arrow-icon" aria-hidden="true"></span></a>
+        <div class="source-grid">
+          <div id="methodology"><h3>How to read this snapshot</h3><p>MARS selected major persistent point sources it could identify and characterize with sufficient observations. The ranking uses a rolling six-month window and depends on data quality and seasonal coverage. The details panel shows a separate rolling 12-month mean over attributed plumes. Observation dates vary within this fixed snapshot.</p><p>Use the snapshot to examine individual sources. Its coverage cannot establish national totals, sector shares, global emissions or whether emissions occurred at an unlisted location. <a href="#ref-dictionary">[8]</a></p><p>Data from UNEP International Methane Emissions Observatory (IMEO), Eye on Methane / MARS, under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. See <a href="DATA_LICENSE.md">the adaptation and licence notes</a>.</p></div>
+          <div><h3>References</h3>
+            <ol class="citations">
+              <li id="ref-ipcc"><a href="https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/">IPCC · AR6 Working Group I, Chapter 7</a></li>
+              <li id="ref-assessment"><a href="https://www.ccacoalition.org/content/global-methane-assessment">UNEP &amp; CCAC · Global Methane Assessment</a></li>
+              <li id="ref-lauvaux"><a href="https://doi.org/10.1126/science.abj4351">Lauvaux et al. · Oil and gas methane ultra-emitters</a></li>
+              <li id="ref-jacob"><a href="https://doi.org/10.5194/acp-22-9617-2022">Jacob et al. · Satellite observations of methane</a></li>
+              <li id="ref-emit"><a href="https://doi.org/10.5067/EMIT/EMITL2BCH4PLM.002">NASA · EMIT methane plume product</a></li>
+              <li id="ref-mars"><a href="https://www.unep.org/en/what-we-do/energy/methane/how-mars-works">UNEP · How MARS works</a></li>
+              <li id="ref-data"><a href="https://methanedata.unep.org/download-dataset">UNEP IMEO · Original data downloads</a></li>
+              <li id="ref-dictionary"><a href="https://methanedata.unep.org/dict-top-emitters">UNEP IMEO · Top 50 data dictionary</a></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><div><strong>The Invisible Emissions Map</strong><p>Independent educational prototype for the NYU Abu Dhabi Space Diplomacy course. Data from <a href="#ref-data">UNEP IMEO</a>.</p></div><a href="#home">Back to top ↑</a></div></footer>
+</body>
+</html>
