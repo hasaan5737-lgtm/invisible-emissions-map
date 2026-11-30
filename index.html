@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="styles.css">
   <script src="assets/leaflet/leaflet.js" defer></script>
   <script src="app.js" defer></script>
+  <script src="quiz.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -24,6 +25,7 @@
         <a href="#from-space">From space</a>
         <a href="#explore">Explore map</a>
         <a href="#action">Detection to action</a>
+        <a href="#quiz">Quiz</a>
         <a href="#sources">Sources</a>
       </nav>
       <a class="header-cta" href="#explore">Open the map <span class="arrow-icon" aria-hidden="true"></span></a>
@@ -130,6 +132,32 @@
           <article><p class="eyebrow">Algeria · 2024 · DZA_S_012</p><h3>Hassi Messaoud</h3><p>UNEP reports mitigation of a methane release linked to an unlit flare and a malfunctioning valve. The case shows how satellite observations can give operators a starting point for investigating equipment, and how subsequent observations can help assess conditions after corrective work.</p><a href="https://wedocs.unep.org/items/33a43a3a-8a2a-4831-8f18-e09e472623b0">Read the UNEP case study <span class="arrow-icon" aria-hidden="true"></span></a></article>
           <article><p class="eyebrow">Nigeria · 2024 · NGA_S_006</p><h3>Niger Delta</h3><p>UNEP reports mitigation of emissions associated with a gas compressor after a leaking component was replaced. The case study also notes signs of possible later emissions. Continued monitoring can help operators and authorities decide when to investigate again.</p><a href="https://wedocs.unep.org/items/93e6eebe-a3e4-4c92-994b-7767ad4c6b97">Read the UNEP case study <span class="arrow-icon" aria-hidden="true"></span></a></article>
         </div>
+      </div>
+    </section>
+
+    <section id="quiz" class="section quiz-section" aria-labelledby="quiz-title">
+      <div class="wrap quiz-layout">
+        <div>
+          <h2 id="quiz-title">Test Your Knowledge</h2>
+          <p class="section-intro">Check what you’ve learned about methane, satellite monitoring and what it takes to turn observations into climate action.</p>
+        </div>
+        <div class="quiz-card" id="quiz-card" hidden>
+          <div class="quiz-progress">
+            <span id="quiz-progress-label"></span>
+            <progress id="quiz-progress" aria-label="Quiz progress"></progress>
+          </div>
+          <div id="quiz-question-view">
+            <h3 id="quiz-question" tabindex="-1"></h3>
+            <div id="quiz-options" class="quiz-options" role="group" aria-labelledby="quiz-question"></div>
+            <div id="quiz-feedback" class="quiz-feedback" role="status" aria-atomic="true"></div>
+            <button id="quiz-next" class="button primary" type="button" hidden></button>
+          </div>
+          <div id="quiz-result" hidden>
+            <h3 id="quiz-score" tabindex="-1"></h3>
+            <button id="quiz-restart" class="button primary" type="button">Try Again</button>
+          </div>
+        </div>
+        <noscript><p class="notice">Enable JavaScript to take the quiz.</p></noscript>
       </div>
     </section>
 
